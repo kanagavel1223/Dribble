@@ -133,9 +133,9 @@ Index.html
     <!-- Header Section -->
     <div class="page-header text-center mb-4">
 
-        <img src="logo.png"
+        <img src="assets/college-logo.jpeg"
              class="img-fluid mb-3"
-             alt="College Logo"
+             alt="Saveetha Engineering College logo and TNEA code 1216"
              style="max-height:120px;">
 
         <h2 class="fw-bold">
