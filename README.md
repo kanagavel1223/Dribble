@@ -346,6 +346,12 @@ Index.html
 
 ## OUTPUT:
 
+<img width="1891" height="917" alt="image" src="https://github.com/user-attachments/assets/bd3e765e-c6b9-4870-8cf8-c3f9ab841b1d" />
+
+<img width="1908" height="876" alt="Screenshot 2026-12-08 105837" src="https://github.com/user-attachments/assets/a76b0fdf-0701-4154-9c91-1d0e3655bc96" />
+
+
+
 
 ## RESULT:
 The Project for responsive web design using Bootstrap is completed successfully.
